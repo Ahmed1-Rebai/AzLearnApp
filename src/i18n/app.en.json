@@ -1,0 +1,122 @@
+{
+  "welcome": {
+    "title": "Your training center, on your phone",
+    "body": "Sign in to your center to follow your courses and stay on top of what it sends you.",
+    "find": "Find your center",
+    "haveLink": "I have a link or a QR code",
+    "language": "العربية",
+    "languageLabel": "Switch the app to Arabic"
+  },
+  "find": {
+    "title": "Find your center",
+    "back": "Back",
+    "searchLabel": "Center name",
+    "searchPlaceholder": "Type the name in Arabic or English",
+    "searchHint": "Type at least two letters.",
+    "searching": "Searching…",
+    "results": "{count, plural, one {# center found} other {# centers found}}",
+    "noResults": "No center matches “{query}”. Check the spelling, or use the link your center gave you.",
+    "linkTitle": "Have a link or a code?",
+    "linkLabel": "Center link or code",
+    "linkPlaceholder": "academy.example.com",
+    "linkHint": "Paste the address of your center's website, or the short code it gave you.",
+    "linkSubmit": "Continue",
+    "linkInvalid": "That does not look like a center's link or code.",
+    "linkNotFound": "We could not find a center at that address.",
+    "scan": "Scan a QR code",
+    "resultHint": "Opens the sign-in for {center}"
+  },
+  "scan": {
+    "title": "Scan your center's code",
+    "hint": "Point the camera at the QR code your center shared.",
+    "permissionTitle": "Allow the camera",
+    "permissionBody": "AZ-Learn uses the camera only to read your center's QR code. Nothing is recorded.",
+    "permissionAllow": "Allow the camera",
+    "permissionDenied": "The camera is off for AZ-Learn. Turn it on in your phone's settings, or type the center's link instead.",
+    "openSettings": "Open settings",
+    "typeInstead": "Type the link instead",
+    "notCenter": "This code is not a training center's link.",
+    "unavailable": "The camera is not available here. Type the center's link instead."
+  },
+  "signIn": {
+    "otherCenter": "Choose another center",
+    "forgotHint": "Opens the center's website",
+    "loadingCenter": "Opening your center…",
+    "centerMissing": "This center is not available. It may have moved or closed.",
+    "codeSentTo": "The code was sent to your email.",
+    "useDifferentAccount": "Use a different account",
+    "title": "Sign in to {center}"
+  },
+  "tabs": {
+    "courses": "Courses",
+    "notifications": "Notifications",
+    "account": "Account"
+  },
+  "courses": {
+    "title": "My courses",
+    "emptyTitle": "No courses yet",
+    "emptyBody": "Courses you join at {center} appear here.",
+    "emptyAction": "Visit the center's website",
+    "lessons": "{count, plural, one {# lesson} other {# lessons}}",
+    "progress": "{percent}% complete",
+    "notStarted": "Not started",
+    "openOnWeb": "Open {course} on the center's website"
+  },
+  "notifications": {
+    "emptyAction": "Notification settings",
+    "unreadCount": "{count, plural, one {# unread} other {# unread}}"
+  },
+  "account": {
+    "title": "Account",
+    "profile": "Profile",
+    "roles": {
+      "admin": "Administrator",
+      "instructor": "Instructor",
+      "trainee": "Trainee"
+    },
+    "language": "Language",
+    "languageSystem": "Same as the phone",
+    "languageArabic": "العربية",
+    "languageEnglish": "English",
+    "restartNote": "The app restarts to change the reading direction.",
+    "appearance": "Appearance",
+    "appearanceSystem": "Same as the phone",
+    "sessions": "Where you are signed in",
+    "switchCenter": "Switch center",
+    "signOutHere": "Sign out on this phone",
+    "signOutEverywhere": "Sign out everywhere",
+    "signOutEverywhereBody": "Every phone and browser signed in to your account at {center} will be signed out, including this one.",
+    "signOutEverywhereConfirm": "Sign out everywhere",
+    "app": "AZ-Learn {version}",
+    "signedInAs": "Signed in as {email}",
+    "roleList": "Your roles: {roles}"
+  },
+  "sessions": {
+    "title": "Where you are signed in",
+    "app": "AZ-Learn app",
+    "browser": "Web browser",
+    "empty": "Your account is signed in only here.",
+    "signOutOthersDone": "That session is signed out."
+  },
+  "switch": {
+    "title": "Switch center",
+    "body": "The accounts on this phone. Each center keeps its own account and sign-in.",
+    "current": "Current",
+    "signInAgain": "Sign in again",
+    "add": "Add a center",
+    "remove": "Remove {center}",
+    "removeTitle": "Remove {center} from this phone?",
+    "removeBody": "You will be signed out of {center} here. Your account at the center stays as it is.",
+    "removeConfirm": "Remove"
+  },
+  "offline": {
+    "banner": "You are offline. Showing what was saved on this phone."
+  },
+  "session": {
+    "expired": "Your session at {center} ended. Sign in again to continue."
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong"
+  }
+}

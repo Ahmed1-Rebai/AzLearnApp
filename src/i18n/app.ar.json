@@ -1,0 +1,122 @@
+{
+  "welcome": {
+    "title": "مركزك التدريبي على هاتفك",
+    "body": "سجّل الدخول إلى مركزك لتتابع دوراتك وما يرسله إليك أولًا بأول.",
+    "find": "ابحث عن مركزك",
+    "haveLink": "لديّ رابط أو رمز QR",
+    "language": "English",
+    "languageLabel": "تغيير لغة التطبيق إلى الإنجليزية"
+  },
+  "find": {
+    "title": "ابحث عن مركزك",
+    "back": "رجوع",
+    "searchLabel": "اسم المركز",
+    "searchPlaceholder": "اكتب الاسم بالعربية أو الإنجليزية",
+    "searchHint": "اكتب حرفين على الأقل.",
+    "searching": "جارٍ البحث…",
+    "results": "{count, plural, zero {لا توجد مراكز} one {مركز واحد} two {مركزان} few {# مراكز} many {# مركزًا} other {# مركز}}",
+    "noResults": "لا يوجد مركز يطابق «{query}». تحقّق من الكتابة، أو استخدم الرابط الذي أعطاك إياه مركزك.",
+    "linkTitle": "لديك رابط أو رمز؟",
+    "linkLabel": "رابط المركز أو رمزه",
+    "linkPlaceholder": "academy.example.com",
+    "linkHint": "الصق عنوان موقع مركزك، أو الرمز القصير الذي أعطاك إياه.",
+    "linkSubmit": "متابعة",
+    "linkInvalid": "لا يبدو هذا رابط مركز أو رمزه.",
+    "linkNotFound": "لم نجد مركزًا على هذا العنوان.",
+    "scan": "مسح رمز QR",
+    "resultHint": "يفتح تسجيل الدخول إلى {center}"
+  },
+  "scan": {
+    "title": "امسح رمز مركزك",
+    "hint": "وجّه الكاميرا إلى رمز QR الذي شاركه مركزك.",
+    "permissionTitle": "السماح باستخدام الكاميرا",
+    "permissionBody": "يستخدم AZ-Learn الكاميرا لقراءة رمز QR الخاص بمركزك فقط، ولا يسجّل شيئًا.",
+    "permissionAllow": "السماح باستخدام الكاميرا",
+    "permissionDenied": "الكاميرا غير مسموح بها لتطبيق AZ-Learn. فعّلها من إعدادات الهاتف، أو اكتب رابط المركز بدلًا من ذلك.",
+    "openSettings": "فتح الإعدادات",
+    "typeInstead": "كتابة الرابط بدلًا من ذلك",
+    "notCenter": "هذا الرمز ليس رابط مركز تدريبي.",
+    "unavailable": "الكاميرا غير متاحة هنا. اكتب رابط المركز بدلًا من ذلك."
+  },
+  "signIn": {
+    "otherCenter": "اختيار مركز آخر",
+    "forgotHint": "يفتح موقع المركز",
+    "loadingCenter": "جارٍ فتح مركزك…",
+    "centerMissing": "هذا المركز غير متاح. ربما انتقل إلى عنوان آخر أو أُغلق.",
+    "codeSentTo": "أُرسل الرمز إلى بريدك الإلكتروني.",
+    "useDifferentAccount": "استخدام حساب آخر",
+    "title": "تسجيل الدخول إلى {center}"
+  },
+  "tabs": {
+    "courses": "الدورات",
+    "notifications": "الإشعارات",
+    "account": "الحساب"
+  },
+  "courses": {
+    "title": "دوراتي",
+    "emptyTitle": "لا توجد دورات بعد",
+    "emptyBody": "تظهر هنا الدورات التي تلتحق بها في {center}.",
+    "emptyAction": "زيارة موقع المركز",
+    "lessons": "{count, plural, zero {لا دروس} one {درس واحد} two {درسان} few {# دروس} many {# درسًا} other {# درس}}",
+    "progress": "أُنجز {percent}٪",
+    "notStarted": "لم تبدأ بعد",
+    "openOnWeb": "فتح {course} على موقع المركز"
+  },
+  "notifications": {
+    "emptyAction": "إعدادات الإشعارات",
+    "unreadCount": "{count, plural, zero {لا إشعارات غير مقروءة} one {إشعار واحد غير مقروء} two {إشعاران غير مقروءين} few {# إشعارات غير مقروءة} many {# إشعارًا غير مقروء} other {# إشعار غير مقروء}}"
+  },
+  "account": {
+    "title": "الحساب",
+    "profile": "الملف الشخصي",
+    "roles": {
+      "admin": "مدير",
+      "instructor": "مدرّب",
+      "trainee": "متدرّب"
+    },
+    "language": "اللغة",
+    "languageSystem": "مثل لغة الهاتف",
+    "languageArabic": "العربية",
+    "languageEnglish": "English",
+    "restartNote": "يُعاد تشغيل التطبيق لتغيير اتجاه القراءة.",
+    "appearance": "المظهر",
+    "appearanceSystem": "مثل إعداد الهاتف",
+    "sessions": "الأجهزة المسجَّل منها الدخول",
+    "switchCenter": "تبديل المركز",
+    "signOutHere": "تسجيل الخروج من هذا الهاتف",
+    "signOutEverywhere": "تسجيل الخروج من كل الأجهزة",
+    "signOutEverywhereBody": "سيُسجَّل خروج كل هاتف ومتصفح مسجَّل الدخول إلى حسابك في {center}، ومنها هذا الهاتف.",
+    "signOutEverywhereConfirm": "تسجيل الخروج من كل الأجهزة",
+    "app": "AZ-Learn {version}",
+    "signedInAs": "مسجَّل الدخول باسم {email}",
+    "roleList": "أدوارك: {roles}"
+  },
+  "sessions": {
+    "title": "الأجهزة المسجَّل منها الدخول",
+    "app": "تطبيق AZ-Learn",
+    "browser": "متصفح ويب",
+    "empty": "حسابك مسجَّل الدخول هنا فقط.",
+    "signOutOthersDone": "سُجِّل خروج تلك الجلسة."
+  },
+  "switch": {
+    "title": "تبديل المركز",
+    "body": "الحسابات المحفوظة على هذا الهاتف. لكل مركز حسابه وتسجيل دخوله الخاص.",
+    "current": "الحالي",
+    "signInAgain": "سجّل الدخول من جديد",
+    "add": "إضافة مركز",
+    "remove": "إزالة {center}",
+    "removeTitle": "إزالة {center} من هذا الهاتف؟",
+    "removeBody": "سيُسجَّل خروجك من {center} على هذا الهاتف، ويبقى حسابك في المركز كما هو.",
+    "removeConfirm": "إزالة"
+  },
+  "offline": {
+    "banner": "لا يوجد اتصال بالإنترنت. نعرض ما حُفظ على هذا الهاتف."
+  },
+  "session": {
+    "expired": "انتهت جلستك في {center}. سجّل الدخول من جديد للمتابعة."
+  },
+  "states": {
+    "loading": "جارٍ التحميل…",
+    "errorTitle": "حدث خطأ ما"
+  }
+}
