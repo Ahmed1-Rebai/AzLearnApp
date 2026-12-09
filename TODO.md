@@ -7,6 +7,7 @@
 Phase **A1, app foundation: `NEEDS_REVIEW`.** Built and checked in Docker; never run on a phone (no EAS project or device yet).
 
 Done:
+
 - Expo SDK 58 project, strict TypeScript, Expo Router, pnpm, ESLint, Prettier, Vitest, CI (`.github/workflows/ci.yml`), EAS profiles (`eas.json`).
 - Welcome, find your center (name in both languages, link or code, QR code), center sign-in with the email code step, forgotten password on the center's website.
 - Center shell with Courses, Notifications and Account tabs in the center's colour; Account with language, appearance, sessions (sign out one or everywhere) and switch center (add, switch, remove).

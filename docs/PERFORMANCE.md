@@ -4,12 +4,12 @@ Budget from the platform's plan: cold start under 1.5 s on a mid-range Android, 
 
 ## Measured (2026-12-09, `expo export`, Expo SDK 58, Hermes)
 
-| Output | Size | Gzip |
-|---|---|---|
-| Android bundle (`.hbc`, 1,546 modules) | 3,339,396 B (3.3 MB) | 1,427,160 B |
-| iOS bundle (`.hbc`, 1,551 modules) | 3,347,776 B (3.3 MB) | 1,427,158 B |
-| Assets shipped with both (six Plex font files, navigation images) | 1,374,100 B | |
-| Web export, largest chunk (screenshots only) | 1,135,036 B | 297,650 B |
+| Output                                                            | Size                 | Gzip        |
+| ----------------------------------------------------------------- | -------------------- | ----------- |
+| Android bundle (`.hbc`, 1,546 modules)                            | 3,339,396 B (3.3 MB) | 1,427,160 B |
+| iOS bundle (`.hbc`, 1,551 modules)                                | 3,347,776 B (3.3 MB) | 1,427,158 B |
+| Assets shipped with both (six Plex font files, navigation images) | 1,374,100 B          |             |
+| Web export, largest chunk (screenshots only)                      | 1,135,036 B          | 297,650 B   |
 
 CI writes the bundle sizes to each run's summary.
 
