@@ -1,0 +1,8 @@
+node_modules
+dist
+.expo
+.cache
+coverage
+pnpm-lock.yaml
+src/api/schema.d.ts
+docs/screenshots
