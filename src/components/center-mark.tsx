@@ -9,7 +9,15 @@ import { media, radius } from "@/theme/tokens";
 import { Text } from "./text";
 
 // The center's logo, or its initial on its own colour when it has none.
-export function CenterMark({ center, size = 48 }: { center: CenterProfile; size?: number }) {
+export function CenterMark({
+  center,
+  size = 48,
+  framed = false,
+}: {
+  center: CenterProfile;
+  size?: number;
+  framed?: boolean;
+}) {
   const { locale } = useI18n();
   const { scheme, colors } = useTheme();
   const name = pickText(center.name, locale, center.slug);
@@ -41,7 +49,12 @@ export function CenterMark({ center, size = 48 }: { center: CenterProfile; size?
     <View
       style={[
         styles.box,
-        { width: size, height: size, borderColor: own.primary, backgroundColor: own.primary },
+        {
+          width: size,
+          height: size,
+          borderColor: framed ? colors.onBrand : own.primary,
+          backgroundColor: own.primary,
+        },
       ]}
       aria-hidden
     >

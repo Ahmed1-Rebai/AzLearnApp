@@ -18,7 +18,7 @@ export function CenterHeader({ account, title }: { account: Account; title: stri
   return (
     <View style={styles.wrap}>
       <View style={[styles.band, { backgroundColor: colors.brandSurface }]}>
-        <CenterMark center={account.center} size={40} />
+        <CenterMark center={account.center} size={40} framed />
         <Text variant="h3" style={[styles.name, { color: colors.onBrand }]} numberOfLines={2}>
           {name}
         </Text>
