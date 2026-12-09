@@ -39,10 +39,12 @@ const persister = createSyncStoragePersister({
   },
 });
 
+// The phone's own connection state, without NetInfo's reachability probe: that would ping a third-party host every
+// minute (and, switched off, it reports every connection as unreachable). A failed request shows its own error.
+NetInfo.configure({ reachabilityShouldRun: () => false });
+
 onlineManager.setEventListener((setOnline) =>
-  NetInfo.addEventListener((state) =>
-    setOnline(state.isConnected !== false && state.isInternetReachable !== false),
-  ),
+  NetInfo.addEventListener((state) => setOnline(state.isConnected !== false)),
 );
 
 // What the person last saw stays readable offline for a week; a new app version starts clean.
