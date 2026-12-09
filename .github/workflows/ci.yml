@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm format
+      - run: pnpm test
+      - name: Bundle for Android and iOS
+        run: pnpm exec expo export --platform android --platform ios --output-dir dist
+        env:
+          CI: "1"
+          EXPO_NO_TELEMETRY: "1"
+      - name: Report bundle size
+        run: |
+          {
+            echo "### Hermes bundles"
+            echo "| Platform | Bytes | Gzip |"
+            echo "|---|---|---|"
+            for f in dist/_expo/static/js/*/*.hbc; do
+              echo "| $(basename "$(dirname "$f")") | $(stat -c %s "$f") | $(gzip -9c "$f" | wc -c) |"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
