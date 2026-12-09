@@ -16,14 +16,7 @@ const physical = [
 module.exports = defineConfig([
   expoConfig,
   {
-    ignores: [
-      "dist/*",
-      ".expo/*",
-      ".cache/*",
-      "coverage/*",
-      "src/api/schema.d.ts",
-      "scripts/stub-api/*",
-    ],
+    ignores: ["dist/*", ".expo/*", ".cache/*", "coverage/*", "src/api/schema.d.ts"],
   },
   {
     files: ["**/*.ts", "**/*.tsx"],
